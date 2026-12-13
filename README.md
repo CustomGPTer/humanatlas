@@ -12,12 +12,29 @@
 
 Human Atlas lets you explore male and female anatomy in 3D: more than 2,300 named structures, body-system layers, isolate, section and explode tools, search in English and Latin, spoken names, lessons and 3D quizzes. It works offline and asks for no permissions at all.
 
-- Male and female 3D anatomy from BodyParts3D and the HuBMAP Human Reference Atlas
-- Over 2,300 named structures you can turn, peel back, isolate and explode
-- Layers for skeleton, muscles, organs, nerves, vessels and more
-- Search with British and American spellings and Latin names, and hear them spoken
-- 3D quizzes with scores, side-by-side compare and saved views
-- No permissions at all: no internet, no adverts, no tracking
+### The atlas
+
+- **Male and female:** Male anatomy from BodyParts3D and female from the HuBMAP Human Reference Atlas, with over 10 million triangles of detail.
+- **Over 2,300 named structures:** Skeleton, muscles, nervous system, heart and vessels, lungs, digestive, urinary, reproductive and sensory organs, and more.
+- **Body system layers:** Show or hide whole systems, set their opacity, or tap through see-through layers.
+- **Isolate, section and explode:** Focus on one part, slice through the body or pull a region apart.
+- **Compare:** Put the male and female models side by side.
+
+### Learn
+
+- **Search:** British and American spellings and Latin names all find the right part.
+- **Hear the names:** English and Latin names spoken by your phone's own offline voice, where one is installed.
+- **Anatomical terminology:** English and Latin terms for key structures, with definitions.
+- **Physiology and lessons:** Heart and lung assemblies, schematic circulation and 13 animated learning schematics.
+- **Bookmarks and saved views:** Save a structure, or the exact view with its camera, slices and layers.
+
+### Quizzes
+
+- **3D identification:** Find a named structure on the model itself.
+- **System identification:** Match each structure to its body system.
+- **Terminology matching:** Pair English names with their Latin terms.
+- **Adaptive revision:** Questions lean towards the body systems you find hardest.
+- **Your progress, kept private:** Scores and history stay on your phone.
 
 ## Download the Human Atlas APK
 
