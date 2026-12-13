@@ -1,6 +1,16 @@
-# Human Atlas
+<p align="center"><img src="screens/humanatlas-icon.svg" width="96" height="96" alt="Human Atlas icon"></p>
 
-Explore the human body in 3D, offline, on your Android phone.
+<h1 align="center">Human Atlas</h1>
+
+<p align="center"><b>The human body in 3D, offline.</b><br>A free Android app. No adverts, no tracking, no internet access.</p>
+
+<p align="center"><a href="https://torusapps.com/humanatlas/"><b>Download Human Atlas APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/humanatlas/privacy/">Privacy policy</a></p>
+
+<p align="center"><img src="screens/humanatlas-1.webp" width="220" alt="Human Atlas screen 1"> <img src="screens/humanatlas-2.webp" width="220" alt="Human Atlas screen 2"> <img src="screens/humanatlas-3.webp" width="220" alt="Human Atlas screen 3"></p>
+
+## About Human Atlas
+
+Human Atlas lets you explore male and female anatomy in 3D: more than 2,300 named structures, body-system layers, isolate, section and explode tools, search in English and Latin, spoken names, lessons and 3D quizzes. It works offline and asks for no permissions at all.
 
 - Male and female 3D anatomy from BodyParts3D and the HuBMAP Human Reference Atlas
 - Over 2,300 named structures you can turn, peel back, isolate and explode
@@ -9,6 +19,21 @@ Explore the human body in 3D, offline, on your Android phone.
 - 3D quizzes with scores, side-by-side compare and saved views
 - No permissions at all: no internet, no adverts, no tracking
 
-Android 10 or later. Developed by Jonathan Jackson.
+## Download the Human Atlas APK
 
-More at [torusapps.com/humanatlas](https://torusapps.com/humanatlas/). This repository holds the app's releases. The app file is in [Releases](https://github.com/CustomGPTer/humanatlas/releases).
+- **Official download:** [torusapps.com/humanatlas](https://torusapps.com/humanatlas/), with the app's screens, release notes and privacy X-ray.
+- **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/humanatlas/releases).
+- **Needs:** Android 10 or later. **Works on:** phones, tablets, foldables.
+- **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
+
+## Privacy
+
+| Adverts | Trackers | Internet access |
+| :---: | :---: | :---: |
+| None | None | No |
+
+Full details: [privacy policy](https://torusapps.com/humanatlas/privacy/) and [terms of use](https://torusapps.com/humanatlas/terms/).
+
+---
+
+Human Atlas is developed by Jonathan Jackson and is one of the free Android apps at [Torus Apps](https://torusapps.com/), all with no adverts and no tracking. Questions: [hello@torusapps.com](mailto:hello@torusapps.com).
